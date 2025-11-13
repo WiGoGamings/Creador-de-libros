@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crea tu libro personal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<form class="contenedor-libro">
+
+    <div>
+        <label for="ano">Año del libro</label>
+        <input id="ano" type="number" placeholder="Año en que se crea">
+        <button type="button" class="btn-class">Enviar</button>
+    </div>
+
+    <div>
+        <label for="titulo">Título del libro</label>
+        <input id="titulo" type="text" placeholder="Ejemplo: Bienvenidos a mi mundo">
+        <button type="button" class="btn-class">Enviar</button>
+    </div>
+
+    <div>
+        <label for="autor">Autor del libro</label>
+        <input id="autor" type="text" placeholder="Autor del libro">
+        <button type="button" class="btn-class">Enviar</button>
+    </div>
+
+    <div>
+        <label for="capitulos">Capítulos (1,2,3...)</label>
+        <input id="capitulos" type="text" placeholder="Capítulos de tu libro">
+        <button type="button" class="btn-class">Enviar</button>
+    </div>
+
+    <div class="Buton">
+        <button id="btn" type="submit">Enviar libro completo</button>
+    </div>
+
+</form>
+<div id="resultado" class="resultado"></div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
